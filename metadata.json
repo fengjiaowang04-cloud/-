@@ -1,0 +1,7 @@
+{
+  "name": "灵感画笔 - 图像提示词分析器",
+  "description": "分析上传图片并生成专业的中文绘图提示词，涵盖文字、细节与光影渲染。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
